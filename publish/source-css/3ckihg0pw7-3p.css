@@ -1,0 +1,1 @@
+nav:has(>.pZKP8q_card:focus-visible)>.pZKP8q_card:not(:focus-visible,:hover){opacity:.6}@media (hover:hover){nav:has(>.pZKP8q_card:hover)>.pZKP8q_card:not(:hover,:focus-visible){opacity:.6}}

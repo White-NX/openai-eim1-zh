@@ -1,0 +1,25 @@
+{
+  "source": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+  "title": "A sonnet for another machine",
+  "published": "2026-12-23",
+  "author": "OpenAI",
+  "model": "gemini-4-hydrogen-low",
+  "model_selection": "Economic execution tier; agy does not publish a per-model price table.",
+  "agy_concurrency": 1,
+  "translation_units": 22,
+  "translated_segments": 2555,
+  "total_segments": 2555,
+  "complete": true,
+  "chapters": 13,
+  "events": 298,
+  "fable_pages": 926,
+  "figures": 14,
+  "gallery_images": 5,
+  "framework": "HTML + CSS + vanilla JavaScript",
+  "runtime_dependencies": [],
+  "approximate_figures": [
+    "figure-simulation",
+    "figure-replay"
+  ],
+  "translation_notes": "./translation-notes.html"
+}

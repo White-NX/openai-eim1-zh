@@ -1,0 +1,1 @@
+.evw-3a_title [data-grip=tilt]{transform-origin:var(--pivot);transform:translate(var(--x), var(--y)) rotate(var(--angle));display:inline-block}.evw-3a_title [data-grip=slide]{left:var(--x);top:var(--y);position:relative}

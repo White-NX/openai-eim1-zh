@@ -1,0 +1,23 @@
+__pycache__/
+*.pyc
+site/
+work/tmp/
+work/testing/
+work/screenshots/
+work/*.log
+work/*.pid
+work/*.lock
+work/*state.json
+work/agy-session-settings.json
+work/translations/*.agy.json
+work/translations/*.stderr.txt
+work/units/*.prompt.txt
+work/units/*.schema.json
+source/agy-credits.txt
+source/agy-plans.txt
+*.zip
+# Local acquisition, translation archives, and browser tooling.
+source/
+work/
+scripts/
+server.py
